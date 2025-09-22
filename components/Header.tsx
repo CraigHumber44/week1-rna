@@ -12,6 +12,7 @@ export default function Header({ name }: HeaderProps) {
         borderRadius: 4,
         padding: 17,
         marginBottom: 50,
+        textAlign: "center",
       }}
     >
       <h1>Welcome to My React App</h1>

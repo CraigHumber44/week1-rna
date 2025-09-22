@@ -2,6 +2,7 @@
 import React from "react";
 import Header from "@/components/Header";
 import MainContent from "@/components/MainContent";
+import Counter from "@/components/Counter";
 
 export default function Home() {
   const appName = "Basic React Component";
@@ -22,7 +23,11 @@ export default function Home() {
       <Header name={appName} />
       <MainContent title={content1.title} content={content1.content} />
       <MainContent title={content2.title} content={content2.content} />
-    </div>
+
+      <h1>Count Buttons</h1>
+      <Counter />
+
+    </div> 
 
   );
 }
